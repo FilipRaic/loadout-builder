@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .idea/
 node_modules/
+
+.claude
+docs
+CLAUDE.md
